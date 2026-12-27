@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- أيقونة نترون: بلورة الحارس داخل حلقة سداسية مع مدار نحاسي -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#0d3550"/>
+      <stop offset="0.55" stop-color="#061827"/>
+      <stop offset="1" stop-color="#020810"/>
+    </radialGradient>
+    <linearGradient id="faceL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bff6ff"/>
+      <stop offset="1" stop-color="#1fb8e0"/>
+    </linearGradient>
+    <linearGradient id="faceR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fe6ff"/>
+      <stop offset="1" stop-color="#0a6f96"/>
+    </linearGradient>
+    <linearGradient id="faceB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2ad0f5"/>
+      <stop offset="1" stop-color="#05506f"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="tile"><rect x="48" y="48" width="928" height="928" rx="212"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect x="48" y="48" width="928" height="928" fill="url(#bg)"/>
+    <!-- هالة خلفية -->
+    <circle cx="512" cy="500" r="300" fill="#21d4ff" opacity="0.22" filter="url(#soft)"/>
+    <!-- خطوط شبكة دقيقة -->
+    <g stroke="#3ee0ff" stroke-opacity="0.07" stroke-width="2">
+      <path d="M48 300H976M48 512H976M48 724H976M300 48V976M512 48V976M724 48V976"/>
+    </g>
+  </g>
+
+  <!-- الحلقة السداسية -->
+  <polygon points="512,150 826,331 826,693 512,874 198,693 198,331" fill="none" stroke="#3ee0ff" stroke-width="26" stroke-linejoin="round" filter="url(#glow)"/>
+  <polygon points="512,205 778,358 778,666 512,819 246,666 246,358" fill="none" stroke="#3ee0ff" stroke-opacity="0.35" stroke-width="6" stroke-dasharray="18 22"/>
+
+  <!-- المدار النحاسي: النصف الخلفي يمر خلف البلورة -->
+  <clipPath id="front"><rect x="0" y="540" width="1024" height="484" transform="rotate(-18 512 540)"/></clipPath>
+  <ellipse cx="512" cy="540" rx="300" ry="92" fill="none" stroke="#ff8a2a" stroke-opacity="0.55" stroke-width="16" transform="rotate(-18 512 540)" filter="url(#glow)"/>
+  <!-- البلورة المضلعة -->
+  <g filter="url(#glow)">
+    <polygon points="512,268 420,470 512,760" fill="url(#faceL)"/>
+    <polygon points="512,268 604,470 512,760" fill="url(#faceR)"/>
+    <polygon points="420,470 512,560 604,470 512,760" fill="url(#faceB)" opacity="0.85"/>
+    <polyline points="512,268 420,470 512,760 604,470 512,268" fill="none" stroke="#e9fdff" stroke-width="8" stroke-linejoin="round"/>
+    <polyline points="420,470 512,560 604,470" fill="none" stroke="#e9fdff" stroke-width="6" stroke-opacity="0.8"/>
+    <line x1="512" y1="268" x2="512" y2="560" stroke="#e9fdff" stroke-width="5" stroke-opacity="0.6"/>
+  </g>
+  <!-- النصف الأمامي من المدار فوق البلورة -->
+  <g clip-path="url(#front)">
+    <ellipse cx="512" cy="540" rx="300" ry="92" fill="none" stroke="#ff9a40" stroke-width="20" transform="rotate(-18 512 540)" filter="url(#glow)"/>
+  </g>
+  <!-- شرارة النواة -->
+  <circle cx="512" cy="508" r="30" fill="#ffffff" filter="url(#glow)"/>
+  <circle cx="512" cy="508" r="13" fill="#ffd2a6"/>
+</svg>

@@ -1,0 +1,18 @@
+/* منتقي المشروع (يُستخدم أيضاً في الشاشة الرئيسية) */
+.project-picker { display: inline-flex; align-items: center; gap: 6px; max-width: 280px; padding: 0 8px; border: 1px solid var(--line); border-radius: 4px; background: rgba(2, 12, 22, .7); color: var(--ink-3); }
+.project-picker.on { border-color: var(--line-2); color: var(--accent); }
+.project-picker select { min-width: 0; max-width: 240px; border: 0; background: transparent; box-shadow: none; padding: 6px 0; color: var(--ink); font: inherit; font-size: 12px; }
+.project-picker select option { background: #04101c; color: var(--ink); }
+.project-picker.compact { max-width: 200px; }
+
+
+/* تلميح الإفلات فوق النافذة */
+.drop-hint {
+  position: fixed; inset: 70px 24px 90px; z-index: 50; display: grid; place-content: center; justify-items: center; gap: 10px;
+  border: 2px dashed var(--accent); border-radius: 8px; background: rgba(2, 14, 26, .82);
+  color: var(--accent); font-size: 18px; text-shadow: var(--glow); pointer-events: none;
+}
+
+/* بطاقة خطأ الصفحة */
+.view-error .panel-body { display: grid; gap: 10px; justify-items: start; }
+.view-error h3 { margin: 0; color: var(--danger); }

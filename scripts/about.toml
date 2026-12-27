@@ -1,0 +1,11 @@
+# cargo about generate — يولّد THIRD_PARTY_NOTICES.txt (راجع scripts/third-party-notices.mjs)
+targets = ["x86_64-pc-windows-msvc"]
+ignore-dev-dependencies = true
+ignore-build-dependencies = true
+accepted = [
+    "MIT", "Apache-2.0", "MIT-0", "BSD-3-Clause", "BSD-2-Clause", "ISC", "Zlib", "0BSD", "BSL-1.0", "CC0-1.0",
+    "CDLA-Permissive-2.0", "IJG", "MPL-2.0", "Unicode-3.0", "Unlicense", "OpenSSL",
+]
+
+[private]
+ignore = true

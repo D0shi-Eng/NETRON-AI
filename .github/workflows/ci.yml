@@ -1,0 +1,77 @@
+name: ci
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref_name != 'main' && github.ref_name != 'develop' }}
+
+jobs:
+  test:
+    # NETRON is a Windows app: cmd, UI Automation and DPAPI tests need the real platform.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
+        with:
+          toolchain: stable
+          components: clippy
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Frontend dependencies
+        working-directory: apps/desktop
+        run: npm ci
+      # Tauri embeds ../dist at compile time, so the UI is built before cargo runs.
+      - name: Frontend build
+        working-directory: apps/desktop
+        run: npm run build
+      - name: Frontend tests
+        working-directory: apps/desktop
+        run: npm test
+      - name: Frontend types
+        working-directory: apps/desktop
+        run: npm run typecheck
+      - run: cargo test --workspace --locked
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      # Real speech recognition and synthesis: downloads whisper.cpp and calls the Edge voice.
+      - name: ffmpeg
+        run: choco install ffmpeg -y --no-progress
+      - name: Speech tests (network)
+        shell: bash
+        run: |
+          cargo test -p netron-core --lib --locked -- --ignored --exact \
+            listen::tests::transcribes_a_known_english_phrase \
+            listen::tests::transcribes_saudi_arabic_speech \
+            speech::tests::each_language_returns_a_real_clip \
+            duplex::stt::tests::arabic_and_english_accuracy_by_model
+
+  audit:
+    # Secrets in the whole history, dependency advisories and licenses.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Secret scan (full history)
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/gitleaks.tgz" https://github.com/gitleaks/gitleaks/releases/download/v8.30.0/gitleaks_8.30.0_linux_x64.tar.gz
+          echo "79a3ab579b53f71efd634f3aaf7e04a0fa0cf206b7ed434638d1547a2470a66e  $RUNNER_TEMP/gitleaks.tgz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/gitleaks.tgz" -C "$RUNNER_TEMP" gitleaks
+          "$RUNNER_TEMP/gitleaks" git --log-opts="--all -m" --redact --no-banner .
+      - name: npm audit
+        working-directory: apps/desktop
+        run: npm audit --audit-level=moderate
+      - uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
+        with:
+          command: check

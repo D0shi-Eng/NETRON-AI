@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <!-- غلاف مستودع نترون: بلورة الحارس، مدار نحاسي، وشبكة HUD -->
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="45%" r="85%">
+      <stop offset="0" stop-color="#0d3550"/>
+      <stop offset="0.5" stop-color="#061827"/>
+      <stop offset="1" stop-color="#020810"/>
+    </radialGradient>
+    <linearGradient id="fL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bff6ff"/><stop offset="1" stop-color="#1fb8e0"/></linearGradient>
+    <linearGradient id="fR" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fe6ff"/><stop offset="1" stop-color="#0a6f96"/></linearGradient>
+    <linearGradient id="fB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2ad0f5"/><stop offset="1" stop-color="#05506f"/></linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a18" stop-opacity="0"/><stop offset="0.5" stop-color="#ffc24d"/><stop offset="1" stop-color="#ff7a18" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1fb8e0" stroke-opacity="0.07"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <circle cx="330" cy="320" r="190" fill="#1fb8e0" opacity="0.22" filter="url(#soft)"/>
+  <!-- حلقة سداسية -->
+  <polygon points="330,120 503,220 503,420 330,520 157,420 157,220" fill="none" stroke="#5fe6ff" stroke-opacity="0.35" stroke-width="2"/>
+  <polygon points="330,150 477,235 477,405 330,490 183,405 183,235" fill="none" stroke="#5fe6ff" stroke-opacity="0.15" stroke-width="1"/>
+  <!-- مدار نحاسي -->
+  <ellipse cx="330" cy="320" rx="240" ry="70" fill="none" stroke="url(#copper)" stroke-width="3" transform="rotate(-18 330 320)"/>
+  <circle cx="548" cy="250" r="16" fill="#ffc24d" opacity="0.18"/>
+  <circle cx="548" cy="250" r="7" fill="#ffc24d"/>
+  <!-- البلورة -->
+  <g filter="url(#glow)">
+    <polygon points="330,190 270,320 330,450" fill="url(#fL)"/>
+    <polygon points="330,190 390,320 330,450" fill="url(#fR)"/>
+    <polygon points="270,320 330,450 390,320 330,360" fill="url(#fB)" opacity="0.85"/>
+  </g>
+  <!-- النص -->
+  <text x="640" y="285" fill="#e6f6ff" font-family="Orbitron, 'Segoe UI', Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="14">NETRON</text>
+  <rect x="644" y="308" width="420" height="3" fill="url(#copper)"/>
+  <text x="644" y="356" fill="#5fe6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="26" letter-spacing="2">Native desktop AI agent · نترون</text>
+  <text x="644" y="400" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="20">Agent · Swarm · Tools · Skills · Memory · Live voice · Permission gate</text>
+  <g font-family="'Share Tech Mono', Consolas, monospace" font-size="16" fill="#ffc24d">
+    <text x="644" y="470">RUST · TAURI 2 · REACT · THREE.JS</text>
+    <text x="644" y="498" fill="#5fe6ff" fill-opacity="0.7">LOCAL-FIRST · WINDOWS</text>
+  </g>
+</svg>

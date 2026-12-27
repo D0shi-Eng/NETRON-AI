@@ -1,0 +1,8 @@
+title = "NETRON"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Deliberately invalid key used by the rejection test in gemini_live_handshake.rs"
+regexes = ['''AIzaSyNETRON-invalid-test-key-0+''']

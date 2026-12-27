@@ -1,0 +1,40 @@
+# Build output
+target/
+target-new/
+dist/
+release/
+out/
+coverage/
+.vite/
+*.tsbuildinfo
+*.pdb
+apps/desktop/src-tauri/gen/schemas/linux-schema.json
+
+# Dependencies
+node_modules/
+
+# Secrets and user data: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.enc
+.netron/
+credentials*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and local assistants
+.idea/
+.vscode/
+.claude/

@@ -1,0 +1,72 @@
+NETRON
+Copyright 2026 Abdulrahman Al-Doshi and the NETRON team
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The license texts of every Rust crate, JavaScript package and web font in the
+installer are in THIRD_PARTY_NOTICES.txt.
+
+
+BUNDLED COMPONENTS
+
+Silero VAD model (crates/netron-core/assets/silero_vad.onnx)
+  Copyright (c) 2020-present Silero Team. MIT License.
+  https://github.com/snakers4/silero-vad
+
+ONNX Runtime (linked into netron.exe)
+  Copyright (c) Microsoft Corporation. MIT License.
+  https://github.com/microsoft/onnxruntime
+  Its own notices: https://github.com/microsoft/onnxruntime/blob/v1.31.0/ThirdPartyNotices.txt
+
+Noto Naskh Arabic (assets/fonts)
+  Copyright 2022 The Noto Project Authors. SIL Open Font License 1.1,
+  full text at the end of THIRD_PARTY_NOTICES.txt.
+  https://github.com/notofonts/arabic
+
+Some crates in netron.exe are under the Mozilla Public License 2.0 (symphonia,
+cssparser, selectors, dtoa-short, option-ext). They are used unmodified; their
+source is at https://crates.io under the versions listed in Cargo.lock.
+
+
+DESIGN CREDIT
+
+The agent loop, tool registry, SKILL.md skills, permission gate, compaction and
+memory graph are inspired by the design of jcode by Jeremy Huang.
+  Copyright (c) 2025 Jeremy Huang. MIT License.
+  https://github.com/1jehuang/jcode
+
+
+DOWNLOADED ON FIRST START, NOT REDISTRIBUTED
+
+whisper.cpp and the ggml-base speech model, both MIT.
+  https://github.com/ggml-org/whisper.cpp
+  https://huggingface.co/ggerganov/whisper.cpp
+
+
+TRADEMARKS
+
+Product and service names in the provider and extension lists belong to their
+owners. They identify what NETRON can connect to and imply no endorsement.
+NETRON is not affiliated with the "Netron" neural-network viewer.
+
+
+MIT LICENSE TEXT
+(for Silero VAD, ONNX Runtime and jcode, each under its copyright line above)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

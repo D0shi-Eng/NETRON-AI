@@ -1,0 +1,51 @@
+[package]
+name = "netron-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "نواة نترون: وكيل، مزوّدون، أدوات، ذاكرة، وصوت"
+
+[dependencies]
+aes-gcm = "0.10"
+async-trait = "0.1"
+base64 = "0.22"
+jpeg-encoder = "0.6"
+chrono = { version = "0.4", features = ["clock"] }
+clap = { version = "4", features = ["derive"] }
+futures-util = "0.3"
+keyring = { version = "3", features = ["windows-native"] }
+rand = "0.8"
+# مستندات PDF: تشكيل العربية (OpenType) وترتيب الاتجاهين
+rustybuzz = "0.20"
+unicode-bidi = "0.3"
+regex = "1"
+cpal = "0.15"
+flate2 = "1"
+msedge-tts = { version = "0.4.1", default-features = false, features = ["tokio-runtime", "blocking"] }
+url = "2"
+reqwest = { version = "0.12", default-features = false, features = ["json", "multipart", "rustls-tls"] }
+sha2 = "0.10"
+tar = "0.4"
+scrypt = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rustls = { version = "0.23", default-features = false, features = ["aws_lc_rs", "std"] }
+sysinfo = "0.33"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "net", "process", "rt-multi-thread", "sync", "time"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["aws_lc_rs", "tls12"] }
+webpki-roots = "1"
+
+urlencoding = "2"
+uuid = { version = "1", features = ["v4"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
+aec3 = "0.4.0"
+ort = "2.0.0-rc.15"
+symphonia = { version = "0.6.1", default-features = false, features = ["mp3"] }
+async-tungstenite = { version = "0.34.1", default-features = false, features = ["tokio-runtime", "tokio-rustls-platform-verifier"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Cryptography", "Win32_System_JobObjects", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Threading", "Win32_Graphics_Gdi", "Win32_UI_WindowsAndMessaging", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_System_Com"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt", "macros"] }

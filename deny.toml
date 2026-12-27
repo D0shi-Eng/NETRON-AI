@@ -1,0 +1,23 @@
+# cargo deny check — التراخيص والتنبيهات الأمنية لاعتماديات نسخة ويندوز
+[graph]
+targets = ["x86_64-pc-windows-msvc"]
+
+[advisories]
+ignore = [
+    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained (not a vulnerability); no replacement release exists yet" },
+    { id = "RUSTSEC-2026-0206", reason = "rustybuzz is unmaintained (not a vulnerability); it only shapes text with the bundled font" },
+]
+
+[licenses]
+allow = [
+    "MIT", "MIT-0", "Apache-2.0", "Apache-2.0 WITH LLVM-exception", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Zlib", "0BSD",
+    "BSL-1.0", "CC0-1.0", "CDLA-Permissive-2.0", "IJG", "MPL-2.0", "Unicode-3.0", "Unlicense",
+]
+
+[bans]
+multiple-versions = "allow"
+wildcards = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

@@ -1,0 +1,46 @@
+/* لوحة المهام: بطاقات قابلة للتنفيذ بحالة حية ونتيجة حقيقية. */
+
+.tasks-page { grid-template-columns: 280px minmax(0, 1fr); align-items: start; }
+.tasks-main { display: grid; gap: 12px; min-width: 0; }
+.tc-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.tc-form input { flex: 1 1 320px; }
+.kanban { grid-template-columns: repeat(4, minmax(0, 1fr)); min-height: 420px; }
+.kcol { min-width: 0; }
+
+.tcard {
+  display: grid; gap: 8px; padding: 10px; border-radius: 4px; min-width: 0;
+  background: rgba(10, 32, 52, .72); border: 1px solid var(--line); border-inline-start: 3px solid var(--accent);
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.tcard:hover { border-color: var(--line-2); box-shadow: var(--glow); }
+.tcard.doing { border-inline-start-color: var(--warn); }
+.tcard.blocked { border-inline-start-color: var(--danger); }
+.tcard.done { border-inline-start-color: var(--ok); }
+.tcard.done header b { color: var(--ink-2); }
+.tcard header { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; }
+.tcard header .icon-btn { flex: none; }
+.tcard header b { min-width: 0; font-size: 13px; font-weight: 600; line-height: 1.45; unicode-bidi: plaintext; text-align: start; overflow-wrap: anywhere; }
+.tc-confirm { display: inline-flex; align-items: center; gap: 2px; }
+.tc-confirm small { color: var(--danger); font-size: 11px; }
+.tc-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+.tc-project { display: inline-flex; align-items: center; gap: 4px; min-width: 0; max-width: 100%; color: var(--ink-3); }
+.tc-project select { min-width: 0; max-width: 170px; padding: 2px 4px; border: 1px solid var(--line); background: rgba(2, 12, 22, .7); color: var(--ink-2); font-size: 11px; border-radius: 3px; }
+.tc-project.wide select { max-width: 240px; padding: 7px 8px; font-size: 12px; }
+.tc-project select option { background: #04101c; }
+.tc-status { padding: 2px 4px; border: 1px solid var(--line); background: #04101c; color: var(--ink-2); font-size: 11px; border-radius: 3px; }
+.tc-time { font: 11px var(--font-mono); color: var(--warn); }
+.tc-running { display: grid; gap: 4px; }
+.tc-running small { color: var(--warn); font-size: 11px; }
+.tc-bar { display: block; height: 3px; border-radius: 2px; overflow: hidden; background: rgba(255, 255, 255, .06); position: relative; }
+.tc-bar::after { content: ''; position: absolute; inset-block: 0; inset-inline-start: -40%; width: 40%; background: linear-gradient(90deg, transparent, var(--warn), transparent); animation: tcSweep 1.4s linear infinite; }
+@keyframes tcSweep { to { inset-inline-start: 100%; } }
+[data-motion='reduced'] .tc-bar::after { animation: none; inset-inline-start: 0; width: 100%; opacity: .5; }
+.tc-result { border-top: 1px dashed var(--line); padding-top: 6px; }
+.tc-toggle { display: inline-flex; align-items: center; gap: 4px; color: var(--ok); font-size: 11px; }
+.tc-result.bad .tc-toggle { color: var(--danger); }
+.tc-result p { margin: 6px 0 0; max-height: 220px; overflow: auto; white-space: pre-wrap; font-size: 12px; color: var(--ink-2); unicode-bidi: plaintext; text-align: start; }
+.tcard footer { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.tc-run { padding: 5px 10px; font-size: 11px; }
+
+@media (max-width: 1280px) { .kanban { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 980px) { .tasks-page { grid-template-columns: 1fr; } .task-stats .panel-body { grid-template-columns: auto 1fr; align-items: center; } }

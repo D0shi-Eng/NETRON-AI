@@ -1,0 +1,1954 @@
+[
+  {
+    "id": "web-browsing",
+    "name": "متصفحي",
+    "nameEn": "My browser",
+    "category": "productivity",
+    "desc": "يفتح الصفحات ويقرؤها ويبحث في الويب عبر أدوات NETRON.",
+    "descEn": "Opens and reads pages and searches the web with NETRON's own tools.",
+    "status": "ready",
+    "kind": "web"
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "category": "productivity",
+    "desc": "اقرأ بريد Gmail ولخّصه (IMAP بكلمة مرور تطبيق).",
+    "descEn": "Read and summarise Gmail (IMAP with an app password).",
+    "status": "email",
+    "kind": "gmail"
+  },
+  {
+    "id": "outlook-mail",
+    "name": "Outlook Mail",
+    "category": "productivity",
+    "desc": "اقرأ بريد Outlook.com و Microsoft 365 ولخّصه.",
+    "descEn": "Read and summarise Outlook.com and Microsoft 365 mail.",
+    "status": "email",
+    "kind": "microsoft"
+  },
+  {
+    "id": "google-calendar",
+    "name": "Google Calendar",
+    "category": "productivity",
+    "desc": "اعرض تقويمك وأحداثك القادمة.",
+    "descEn": "Your calendar and upcoming events.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "category": "business",
+    "desc": "اقرأ ملف حسابك المهني ومنشوراته.",
+    "descEn": "Your professional profile and posts.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "category": "productivity",
+    "desc": "اقرأ القنوات وآخر الرسائل.",
+    "descEn": "Read channels and recent messages.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.slack.com/mcp"
+  },
+  {
+    "id": "instagram-creator-marketplace",
+    "name": "Instagram Creator Marketplace",
+    "category": "business",
+    "desc": "اكتشف صناع محتوى لعلامتك.",
+    "descEn": "Find creators for your brand.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "higgsfield",
+    "name": "Higgsfield",
+    "category": "creative",
+    "desc": "أنشئ صوراً وفيديوهات سينمائية.",
+    "descEn": "Create cinematic images and videos.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.higgsfield.ai/mcp"
+  },
+  {
+    "id": "similarweb",
+    "name": "Similarweb",
+    "category": "business",
+    "desc": "حركة مرور المواقع وبيانات تحسين محركات البحث.",
+    "descEn": "Website traffic and search optimisation data.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.similarweb.com/mcp"
+  },
+  {
+    "id": "databank",
+    "name": "DataBank",
+    "category": "finance",
+    "desc": "مؤشرات البنك الدولي الرسمية لأي بلد.",
+    "descEn": "Official World Bank indicators for any country.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "google-workspace",
+    "name": "Google Workspace",
+    "category": "productivity",
+    "desc": "ابحث في ملفات Google Drive واقرأها.",
+    "descEn": "Search and read Google Drive files.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "productivity",
+    "desc": "اقرأ صفحات مساحة عمل Notion.",
+    "descEn": "Read pages in your Notion workspace.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.notion.com/mcp"
+  },
+  {
+    "id": "x-twitter",
+    "name": "X (Twitter)",
+    "category": "business",
+    "desc": "ابحث في المنشورات العامة والملفات الشخصية.",
+    "descEn": "Search public posts and profiles.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "meta-ads-manager",
+    "name": "Meta Ads Manager",
+    "category": "business",
+    "desc": "الحسابات الإعلانية والحملات ونتائجها.",
+    "descEn": "Ad accounts, campaigns and results.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.facebook.com/ads"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "category": "dev",
+    "desc": "المستودعات والقضايا وطلبات الدمج.",
+    "descEn": "Repositories, issues and pull requests.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://api.githubcopilot.com/mcp/"
+  },
+  {
+    "id": "brand24",
+    "name": "Brand24",
+    "category": "business",
+    "desc": "راقب ذكر علامتك التجارية.",
+    "descEn": "Track mentions of your brand.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "tiktok-for-business",
+    "name": "TikTok for Business",
+    "category": "business",
+    "desc": "حملات إعلانات TikTok وتقاريرها.",
+    "descEn": "TikTok ad campaigns and reports.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "category": "dev",
+    "desc": "مشاريع Vercel وعمليات النشر.",
+    "descEn": "Vercel projects and deployments.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.vercel.com"
+  },
+  {
+    "id": "similarweb-app",
+    "name": "Similarweb (App)",
+    "category": "business",
+    "desc": "بيانات الزيارات والتطبيقات.",
+    "descEn": "Traffic and app data.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "ahrefs",
+    "name": "Ahrefs",
+    "category": "business",
+    "desc": "أداء السيو والروابط الخلفية.",
+    "descEn": "SEO performance and backlinks.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://api.ahrefs.com/mcp/mcp"
+  },
+  {
+    "id": "dify",
+    "name": "Dify",
+    "category": "dev",
+    "desc": "صِل Dify ونسّق سير العمل.",
+    "descEn": "Connect Dify and coordinate workflows.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "category": "dev",
+    "desc": "مشاريع Supabase ومؤسساتك.",
+    "descEn": "Supabase projects and organisations.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.supabase.com/mcp"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "creative",
+    "desc": "اعرض تصاميم Canva.",
+    "descEn": "View your Canva designs.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.canva.com/mcp"
+  },
+  {
+    "id": "prisma-postgres",
+    "name": "Prisma Postgres",
+    "category": "dev",
+    "desc": "قواعد Postgres وإدارتها.",
+    "descEn": "Manage Postgres databases.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.prisma.io/mcp"
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "category": "productivity",
+    "desc": "أتمتة سير العمل عبر آلاف التطبيقات.",
+    "descEn": "Automate work across thousands of apps.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.zapier.com/api/mcp/mcp"
+  },
+  {
+    "id": "heygen",
+    "name": "HeyGen",
+    "category": "creative",
+    "desc": "الأفاتارات والفيديوهات المولّدة.",
+    "descEn": "Avatars and generated videos.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.heygen.com/mcp/v1/"
+  },
+  {
+    "id": "hugging-face",
+    "name": "Hugging Face",
+    "category": "dev",
+    "desc": "ابحث في النماذج ومجموعات البيانات.",
+    "descEn": "Search models and datasets.",
+    "status": "mcp",
+    "kind": "open",
+    "mcp": "https://huggingface.co/mcp"
+  },
+  {
+    "id": "mobbin",
+    "name": "Mobbin",
+    "category": "creative",
+    "desc": "شاشات تطبيقات حقيقية لأنماط التصميم.",
+    "descEn": "Real app screens for design patterns.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "category": "dev",
+    "desc": "النطاقات وسجلات DNS والحسابات.",
+    "descEn": "Domains, DNS records and accounts.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "cloudflare-worker-bindings",
+    "name": "Cloudflare Worker Bindings",
+    "category": "dev",
+    "desc": "إدارة Workers وموارده.",
+    "descEn": "Manage Workers and their resources.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://bindings.mcp.cloudflare.com/mcp"
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "category": "productivity",
+    "desc": "اجتماعاتك وتسجيلاتها.",
+    "descEn": "Your meetings and recordings.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "category": "finance",
+    "desc": "الرصيد والعملاء والمدفوعات والفواتير.",
+    "descEn": "Balance, customers, payments and invoices.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.stripe.com"
+  },
+  {
+    "id": "metabase",
+    "name": "Metabase",
+    "category": "dev",
+    "desc": "تحليلات Metabase.",
+    "descEn": "Metabase analytics.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "category": "dev",
+    "desc": "نماذج OpenAI بمفتاحك (من صفحة النماذج).",
+    "descEn": "OpenAI models with your key (Models page).",
+    "status": "ready",
+    "kind": "models"
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "category": "productivity",
+    "desc": "حوّل سيناريوهات Make إلى أدوات.",
+    "descEn": "Turn Make scenarios into tools.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.make.com"
+  },
+  {
+    "id": "outlook-calendar",
+    "name": "Outlook Calendar",
+    "category": "productivity",
+    "desc": "أحداث تقويم Outlook.",
+    "descEn": "Outlook calendar events.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "crypto-com",
+    "name": "Crypto.com",
+    "category": "finance",
+    "desc": "أسعار السوق ودفاتر الطلبات.",
+    "descEn": "Market prices and order books.",
+    "status": "mcp",
+    "kind": "open",
+    "mcp": "https://mcp.crypto.com/market-data/mcp"
+  },
+  {
+    "id": "openrouter-api",
+    "name": "OpenRouter API",
+    "category": "dev",
+    "desc": "نماذج OpenRouter بمفتاحك (من صفحة النماذج).",
+    "descEn": "OpenRouter models with your key (Models page).",
+    "status": "ready",
+    "kind": "models"
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "category": "productivity",
+    "desc": "القواعد والسجلات.",
+    "descEn": "Bases and records.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.airtable.com/mcp"
+  },
+  {
+    "id": "line",
+    "name": "LINE",
+    "category": "business",
+    "desc": "حساب LINE الرسمي وحصة الرسائل.",
+    "descEn": "LINE official account and message quota.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "playwright",
+    "name": "Playwright",
+    "category": "dev",
+    "desc": "أتمتة المتصفحات للاختبار والاستخراج.",
+    "descEn": "Browser automation for testing and extraction.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "creative",
+    "desc": "توليد الكلام (من صفحة الصوت).",
+    "descEn": "Speech generation (Voice page).",
+    "status": "ready",
+    "kind": "voice"
+  },
+  {
+    "id": "similarweb-api",
+    "name": "Similarweb API",
+    "category": "business",
+    "desc": "حركة المواقع ومعلومات المنافسين.",
+    "descEn": "Website traffic and competitor data.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "grok",
+    "name": "Grok",
+    "category": "dev",
+    "desc": "نماذج Grok (من صفحة النماذج).",
+    "descEn": "Grok models (Models page).",
+    "status": "ready",
+    "kind": "models"
+  },
+  {
+    "id": "tl-dv",
+    "name": "tl;dv",
+    "category": "productivity",
+    "desc": "تفريغ الاجتماعات واللحظات المهمة.",
+    "descEn": "Meeting transcripts and key moments.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "ahrefs-api",
+    "name": "Ahrefs API",
+    "category": "business",
+    "desc": "تقييم النطاق والكلمات العضوية.",
+    "descEn": "Domain rating and organic keywords.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "n8n-api",
+    "name": "n8n API",
+    "category": "productivity",
+    "desc": "سير عمل مؤتمت يصل التطبيقات.",
+    "descEn": "Automated workflows that link apps.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "wix",
+    "name": "Wix",
+    "category": "business",
+    "desc": "بيانات الموقع وأتمتة Wix.",
+    "descEn": "Site data and Wix automation.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.wix.com/mcp"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "category": "productivity",
+    "desc": "بحث آني بإجابات موثّقة.",
+    "descEn": "Live search with cited answers.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "serena",
+    "name": "Serena",
+    "category": "dev",
+    "desc": "إدارة شيفرة دلالية وأدوات تحرير.",
+    "descEn": "Semantic code tools and editing.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "asana",
+    "name": "Asana",
+    "category": "productivity",
+    "desc": "مساحات العمل والمشاريع والمهام.",
+    "descEn": "Workspaces, projects and tasks.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.asana.com/v2/mcp"
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "category": "creative",
+    "desc": "مواقع Webflow ومجموعات المحتوى.",
+    "descEn": "Webflow sites and content collections.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.webflow.com/mcp"
+  },
+  {
+    "id": "cloudflare-api",
+    "name": "Cloudflare API",
+    "category": "dev",
+    "desc": "بنية الويب عبر واجهة Cloudflare.",
+    "descEn": "Web infrastructure through the Cloudflare API.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.cloudflare.com/mcp"
+  },
+  {
+    "id": "paypal-for-business",
+    "name": "PayPal for Business",
+    "category": "finance",
+    "desc": "المعاملات والفواتير.",
+    "descEn": "Transactions and invoices.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.paypal.com/mcp"
+  },
+  {
+    "id": "context7",
+    "name": "Context7",
+    "category": "dev",
+    "desc": "توثيق محدّث للمكتبات البرمجية.",
+    "descEn": "Up-to-date documentation for code libraries.",
+    "status": "mcp",
+    "kind": "open",
+    "mcp": "https://mcp.context7.com/mcp"
+  },
+  {
+    "id": "zoho",
+    "name": "Zoho",
+    "category": "business",
+    "desc": "Zoho CRM وBooks وDesk.",
+    "descEn": "Zoho CRM, Books and Desk.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "category": "dev",
+    "desc": "المشكلات وإدارة المشاريع.",
+    "descEn": "Issues and project management.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.linear.app/mcp"
+  },
+  {
+    "id": "typeform",
+    "name": "Typeform",
+    "category": "business",
+    "desc": "النماذج والردود.",
+    "descEn": "Forms and responses.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "google-gemini",
+    "name": "Google Gemini",
+    "category": "dev",
+    "desc": "نماذج Gemini (من صفحة النماذج).",
+    "descEn": "Gemini models (Models page).",
+    "status": "ready",
+    "kind": "models"
+  },
+  {
+    "id": "mailchimp-marketing",
+    "name": "Mailchimp Marketing",
+    "category": "business",
+    "desc": "الجماهير والحملات البريدية.",
+    "descEn": "Audiences and email campaigns.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.mailchimp.com/mcp"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "category": "dev",
+    "desc": "نماذج Claude (من صفحة النماذج).",
+    "descEn": "Claude models (Models page).",
+    "status": "ready",
+    "kind": "models"
+  },
+  {
+    "id": "fireflies",
+    "name": "Fireflies",
+    "category": "productivity",
+    "desc": "تفريغ الاجتماعات ورؤاها.",
+    "descEn": "Meeting transcripts and insights.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://api.fireflies.ai/mcp"
+  },
+  {
+    "id": "box",
+    "name": "Box",
+    "category": "productivity",
+    "desc": "المجلدات والملفات والبحث فيها.",
+    "descEn": "Folders, files and search.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.box.com"
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "category": "dev",
+    "desc": "مشاريع Postgres وفروعها.",
+    "descEn": "Postgres projects and branches.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.neon.tech/mcp"
+  },
+  {
+    "id": "xero",
+    "name": "Xero",
+    "category": "finance",
+    "desc": "البيانات المالية والتقارير.",
+    "descEn": "Financial data and reports.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.xero.com/mcp"
+  },
+  {
+    "id": "mercury",
+    "name": "Mercury",
+    "category": "finance",
+    "desc": "الحسابات والنشاط المصرفي.",
+    "descEn": "Accounts and banking activity.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.mercury.com/mcp"
+  },
+  {
+    "id": "jotform",
+    "name": "Jotform",
+    "category": "business",
+    "desc": "النماذج وجمع البيانات.",
+    "descEn": "Forms and data collection.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.jotform.com/mcp"
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl",
+    "category": "dev",
+    "desc": "استخراج الويب والزحف.",
+    "descEn": "Web extraction and crawling.",
+    "status": "mcp",
+    "kind": "open",
+    "mcp": "https://mcp.firecrawl.dev/mcp"
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "category": "business",
+    "desc": "عمليات المتجر والتجارة.",
+    "descEn": "Store and commerce operations.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "posthog",
+    "name": "PostHog",
+    "category": "dev",
+    "desc": "تحليلات المنتج والتجارب.",
+    "descEn": "Product analytics and experiments.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.posthog.com/mcp"
+  },
+  {
+    "id": "apollo-api",
+    "name": "Apollo API",
+    "category": "business",
+    "desc": "التنقيب عن العملاء.",
+    "descEn": "Prospecting for customers.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "pophive",
+    "name": "PopHIVE",
+    "category": "health",
+    "desc": "بيانات الصحة العامة.",
+    "descEn": "Public health data.",
+    "status": "mcp",
+    "kind": "open",
+    "mcp": "https://mcp.pophive.org/mcp"
+  },
+  {
+    "id": "jsonbin-io",
+    "name": "JSONBin.io",
+    "category": "dev",
+    "desc": "تخزين بيانات JSON.",
+    "descEn": "JSON data storage.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "apollo",
+    "name": "Apollo",
+    "category": "business",
+    "desc": "عملاء B2B والتواصل معهم.",
+    "descEn": "B2B prospects and outreach.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.apollo.io/mcp"
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "category": "creative",
+    "desc": "الكلام والموسيقى والصور والفيديو.",
+    "descEn": "Speech, music, images and video.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "category": "dev",
+    "desc": "نماذج Cohere.",
+    "descEn": "Cohere models.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist",
+    "category": "productivity",
+    "desc": "المشاريع والمهام النشطة.",
+    "descEn": "Projects and active tasks.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://ai.todoist.net/mcp"
+  },
+  {
+    "id": "kling",
+    "name": "Kling",
+    "category": "creative",
+    "desc": "توليد فيديو بالذكاء الاصطناعي.",
+    "descEn": "AI video generation.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "category": "productivity",
+    "desc": "أتمتة المهام وسير العمل.",
+    "descEn": "Task and workflow automation.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.clickup.com/mcp"
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "category": "dev",
+    "desc": "الأخطاء وأسبابها الجذرية.",
+    "descEn": "Errors and their root causes.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.sentry.dev/mcp"
+  },
+  {
+    "id": "flux-api",
+    "name": "Flux API",
+    "category": "creative",
+    "desc": "صور مولّدة بأساليب متنوعة.",
+    "descEn": "Generated images in many styles.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "dropbox-api",
+    "name": "Dropbox API",
+    "category": "productivity",
+    "desc": "الملفات والمجلدات والمشاركة.",
+    "descEn": "Files, folders and sharing.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.dropbox.com/mcp"
+  },
+  {
+    "id": "monday-com",
+    "name": "monday.com",
+    "category": "productivity",
+    "desc": "المهام واللوحات.",
+    "descEn": "Tasks and boards.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.monday.com/mcp"
+  },
+  {
+    "id": "heygen-api",
+    "name": "HeyGen API",
+    "category": "creative",
+    "desc": "فيديوهات بأفاتارات واقعية.",
+    "descEn": "Videos with realistic avatars.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "granola",
+    "name": "Granola",
+    "category": "productivity",
+    "desc": "محاضر الاجتماعات وأفكارها.",
+    "descEn": "Meeting notes and ideas.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.granola.ai/mcp"
+  },
+  {
+    "id": "morningstar",
+    "name": "Morningstar",
+    "category": "finance",
+    "desc": "بيانات وأبحاث الاستثمار.",
+    "descEn": "Investment data and research.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.morningstar.com/mcp"
+  },
+  {
+    "id": "revenuecat",
+    "name": "RevenueCat",
+    "category": "business",
+    "desc": "اشتراكات التطبيقات.",
+    "descEn": "App subscriptions.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.revenuecat.ai/mcp"
+  },
+  {
+    "id": "explorium",
+    "name": "Explorium",
+    "category": "business",
+    "desc": "بيانات الأعمال والتواصل.",
+    "descEn": "Business and contact data.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.explorium.ai/mcp"
+  },
+  {
+    "id": "intercom",
+    "name": "Intercom",
+    "category": "business",
+    "desc": "جهات الاتصال والمحادثات.",
+    "descEn": "Contacts and conversations.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.intercom.com/mcp"
+  },
+  {
+    "id": "tripo-api",
+    "name": "Tripo API",
+    "category": "creative",
+    "desc": "نماذج ثلاثية الأبعاد من النص والصور.",
+    "descEn": "3D models from text and images.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "atlassian",
+    "name": "Atlassian",
+    "category": "dev",
+    "desc": "Jira وConfluence وCompass.",
+    "descEn": "Jira, Confluence and Compass.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.atlassian.com/v1/mcp"
+  },
+  {
+    "id": "close",
+    "name": "Close",
+    "category": "business",
+    "desc": "مسار المبيعات في Close.",
+    "descEn": "Your sales pipeline in Close.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.close.com/mcp"
+  },
+  {
+    "id": "wrike",
+    "name": "Wrike",
+    "category": "productivity",
+    "desc": "المجلدات والمشاريع والمهام.",
+    "descEn": "Folders, projects and tasks.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "hubspot",
+    "name": "HubSpot",
+    "category": "business",
+    "desc": "جهات الاتصال والشركات والصفقات.",
+    "descEn": "Contacts, companies and deals.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.hubspot.com"
+  },
+  {
+    "id": "ilert",
+    "name": "ilert",
+    "category": "dev",
+    "desc": "التنبيهات والحوادث والمناوبة.",
+    "descEn": "Alerts, incidents and on-call.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.ilert.com/mcp"
+  },
+  {
+    "id": "neimo",
+    "name": "Neimo",
+    "category": "business",
+    "desc": "معلومات تنظيمية للفرق القانونية.",
+    "descEn": "Regulatory information for legal teams.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "google-ads",
+    "name": "Google Ads",
+    "category": "business",
+    "desc": "حسابات Google Ads وحملاتها.",
+    "descEn": "Google Ads accounts and campaigns.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "tomtom-maps",
+    "name": "TomTom Maps",
+    "category": "travel",
+    "desc": "الترميز الجغرافي والمسارات.",
+    "descEn": "Geocoding and routes.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "adjust-api",
+    "name": "Adjust API",
+    "category": "business",
+    "desc": "الإسناد وأداء الحملات.",
+    "descEn": "Attribution and campaign performance.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "tailscale",
+    "name": "Tailscale",
+    "category": "dev",
+    "desc": "أجهزتك عبر شبكة Tailscale.",
+    "descEn": "Devices on your Tailscale network.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "mindbody-api",
+    "name": "Mindbody API",
+    "category": "health",
+    "desc": "أعمال اللياقة والجداول.",
+    "descEn": "Fitness businesses and schedules.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "kalshi-api",
+    "name": "Kalshi API",
+    "category": "finance",
+    "desc": "أسواق التنبؤ وأحداثها.",
+    "descEn": "Prediction markets and events.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "toast-api",
+    "name": "Toast API",
+    "category": "business",
+    "desc": "قوائم المطاعم والطلبات.",
+    "descEn": "Restaurant menus and orders.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "etoro-api",
+    "name": "eToro API",
+    "category": "finance",
+    "desc": "المحافظ والأسواق.",
+    "descEn": "Portfolios and markets.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "yelp-api",
+    "name": "Yelp API",
+    "category": "travel",
+    "desc": "الأعمال المحلية ومراجعاتها.",
+    "descEn": "Local businesses and reviews.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "clover-api",
+    "name": "Clover API",
+    "category": "finance",
+    "desc": "طلبات التاجر والمدفوعات.",
+    "descEn": "Merchant orders and payments.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "wave-api",
+    "name": "Wave API",
+    "category": "finance",
+    "desc": "الفواتير والمحاسبة.",
+    "descEn": "Invoices and accounting.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "zendesk-api",
+    "name": "Zendesk API",
+    "category": "business",
+    "desc": "تذاكر الدعم والمستخدمون.",
+    "descEn": "Support tickets and users.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.zendesk.com/mcp"
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "category": "creative",
+    "desc": "إنشاء الأغاني.",
+    "descEn": "Song creation.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "publer-api",
+    "name": "Publer API",
+    "category": "business",
+    "desc": "جدولة المنشورات.",
+    "descEn": "Post scheduling.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote",
+    "category": "productivity",
+    "desc": "الملاحظات وتنظيمها.",
+    "descEn": "Notes and how they are organised.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.evernote.com/mcp"
+  },
+  {
+    "id": "anchor-browser",
+    "name": "Anchor Browser",
+    "category": "dev",
+    "desc": "مهام ويب في متصفحات سحابية.",
+    "descEn": "Web tasks in cloud browsers.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://api.anchorbrowser.io/mcp"
+  },
+  {
+    "id": "my-real-trip",
+    "name": "MyRealTrip",
+    "category": "travel",
+    "desc": "عروض السفر والإقامة.",
+    "descEn": "Travel and accommodation offers.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "fastmail",
+    "name": "Fastmail",
+    "category": "productivity",
+    "desc": "بريد Fastmail عبر IMAP.",
+    "descEn": "Fastmail over IMAP.",
+    "status": "email",
+    "kind": "imap"
+  },
+  {
+    "id": "picsart",
+    "name": "Picsart",
+    "category": "creative",
+    "desc": "إنشاء الصور والفيديو وتحريرها.",
+    "descEn": "Create and edit images and video.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.picsart.io/mcp"
+  },
+  {
+    "id": "tana-outliner",
+    "name": "Tana Outliner",
+    "category": "productivity",
+    "desc": "العقد والحقول في Tana.",
+    "descEn": "Nodes and fields in Tana.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "category": "dev",
+    "desc": "المقاييس والتنبيهات.",
+    "descEn": "Metrics and alerts.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.datadoghq.com/api/unstable/mcp-server/mcp"
+  },
+  {
+    "id": "lovie",
+    "name": "Lovie",
+    "category": "finance",
+    "desc": "تدفقات تمويل الشركات.",
+    "descEn": "Company funding flows.",
+    "status": "mcp",
+    "kind": "open",
+    "mcp": "https://mcp.lovie.co/mcp"
+  },
+  {
+    "id": "amplitude-eu",
+    "name": "Amplitude EU",
+    "category": "dev",
+    "desc": "بيانات المنتج وسلوك المستخدم.",
+    "descEn": "Product data and user behaviour.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.eu.amplitude.com/mcp"
+  },
+  {
+    "id": "coinbase",
+    "name": "Coinbase",
+    "category": "finance",
+    "desc": "الأسعار الفورية.",
+    "descEn": "Spot prices.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "adaptlypost",
+    "name": "AdaptlyPost",
+    "category": "business",
+    "desc": "جدولة النشر الاجتماعي.",
+    "descEn": "Social post scheduling.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.adaptlypost.com/mcp"
+  },
+  {
+    "id": "meticulous",
+    "name": "Meticulous",
+    "category": "dev",
+    "desc": "نتائج الاختبارات والفروق البصرية.",
+    "descEn": "Test results and visual differences.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "restream",
+    "name": "Restream",
+    "category": "creative",
+    "desc": "البث والفعاليات.",
+    "descEn": "Streams and events.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.restream.io/mcp"
+  },
+  {
+    "id": "tana",
+    "name": "Tana",
+    "category": "productivity",
+    "desc": "محتوى مساحة Tana.",
+    "descEn": "Content of your Tana workspace.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "imagineart",
+    "name": "ImagineArt",
+    "category": "creative",
+    "desc": "صور وفيديو وموسيقى.",
+    "descEn": "Images, video and music.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.imagine.art/mcp"
+  },
+  {
+    "id": "respond-io",
+    "name": "Respond.io",
+    "category": "business",
+    "desc": "محادثات العملاء.",
+    "descEn": "Customer conversations.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.respond.io/mcp"
+  },
+  {
+    "id": "opsera",
+    "name": "Opsera",
+    "category": "dev",
+    "desc": "خطوط DevOps.",
+    "descEn": "DevOps pipelines.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.opsera.io/mcp"
+  },
+  {
+    "id": "falconer",
+    "name": "Falconer",
+    "category": "productivity",
+    "desc": "المعرفة وتنظيمها.",
+    "descEn": "Knowledge and how it is organised.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "checkmarx",
+    "name": "Checkmarx",
+    "category": "dev",
+    "desc": "ثغرات أمان التطبيقات.",
+    "descEn": "Application security vulnerabilities.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "category": "business",
+    "desc": "استراتيجيات دخول السوق.",
+    "descEn": "Go-to-market strategies.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "pletor",
+    "name": "Pletor",
+    "category": "creative",
+    "desc": "سير عمل إبداعي وأصول.",
+    "descEn": "Creative workflows and assets.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "sandboxaq",
+    "name": "SandboxAQ",
+    "category": "health",
+    "desc": "محاكاة علمية للأدوية.",
+    "descEn": "Scientific drug simulation.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "braintrust",
+    "name": "Braintrust",
+    "category": "dev",
+    "desc": "تتبع الوكلاء وتقييماتهم.",
+    "descEn": "Agent tracing and evaluation.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://api.braintrust.dev/mcp"
+  },
+  {
+    "id": "atlan",
+    "name": "Atlan",
+    "category": "dev",
+    "desc": "سياق البيانات المحكومة.",
+    "descEn": "Governed data context.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.atlan.com/mcp"
+  },
+  {
+    "id": "onesignal",
+    "name": "OneSignal",
+    "category": "business",
+    "desc": "الرسائل والجماهير.",
+    "descEn": "Messages and audiences.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "1inch",
+    "name": "1inch",
+    "category": "finance",
+    "desc": "عروض DeFi والمحافظ.",
+    "descEn": "DeFi quotes and wallets.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "sourcegraph",
+    "name": "Sourcegraph",
+    "category": "dev",
+    "desc": "استكشاف الشيفرة.",
+    "descEn": "Code exploration.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://sourcegraph.com/.api/mcp/v1"
+  },
+  {
+    "id": "render",
+    "name": "Render",
+    "category": "dev",
+    "desc": "خدمات Render ونشرها.",
+    "descEn": "Render services and deploys.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.render.com/mcp"
+  },
+  {
+    "id": "fitbod",
+    "name": "Fitbod",
+    "category": "health",
+    "desc": "تمارين مخصّصة.",
+    "descEn": "Personalised workouts.",
+    "status": "mcp",
+    "kind": "open",
+    "mcp": "https://mcp.fitbod.me/mcp"
+  },
+  {
+    "id": "gitbook",
+    "name": "GitBook",
+    "category": "dev",
+    "desc": "مؤسسات GitBook ومساحاته.",
+    "descEn": "GitBook organisations and spaces.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.gitbook.com/mcp"
+  },
+  {
+    "id": "rhizome-ai",
+    "name": "Rhizome AI",
+    "category": "health",
+    "desc": "سجلات صحية موثّقة.",
+    "descEn": "Verified health records.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "coros",
+    "name": "COROS",
+    "category": "health",
+    "desc": "النشاط والنوم والتعافي.",
+    "descEn": "Activity, sleep and recovery.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.coros.com/mcp"
+  },
+  {
+    "id": "wispr-flow",
+    "name": "Wispr Flow",
+    "category": "productivity",
+    "desc": "محاضر الاجتماعات والملاحظات.",
+    "descEn": "Meeting minutes and notes.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "smartspectra",
+    "name": "SmartSpectra",
+    "category": "health",
+    "desc": "مفاتيح واستخدام SmartSpectra.",
+    "descEn": "SmartSpectra keys and usage.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "resolve",
+    "name": "Resolve",
+    "category": "dev",
+    "desc": "التحقق في الحوادث.",
+    "descEn": "Incident investigation.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "oath",
+    "name": "Oath",
+    "category": "dev",
+    "desc": "حسابات سرية ومنطق مبني على الأدلة.",
+    "descEn": "Confidential calculations and evidence-based logic.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "icepanel",
+    "name": "IcePanel",
+    "category": "dev",
+    "desc": "نماذج معمارية.",
+    "descEn": "Architecture models.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.icepanel.io/mcp"
+  },
+  {
+    "id": "interactive-brokers",
+    "name": "Interactive Brokers",
+    "category": "finance",
+    "desc": "المحافظ وبيانات السوق.",
+    "descEn": "Portfolios and market data.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "monte-carlo",
+    "name": "Monte Carlo",
+    "category": "dev",
+    "desc": "تنبيهات البيانات وأصولها.",
+    "descEn": "Data alerts and assets.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://integrations.getmontecarlo.com/mcp"
+  },
+  {
+    "id": "navan",
+    "name": "Navan",
+    "category": "travel",
+    "desc": "السفر والمصروفات.",
+    "descEn": "Travel and expenses.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.navan.com/mcp"
+  },
+  {
+    "id": "raisely",
+    "name": "Raisely",
+    "category": "business",
+    "desc": "حملات جمع التبرعات.",
+    "descEn": "Fundraising campaigns.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.raisely.com/mcp"
+  },
+  {
+    "id": "githits",
+    "name": "GitHits",
+    "category": "dev",
+    "desc": "أمثلة شيفرة مفتوحة المصدر.",
+    "descEn": "Open-source code examples.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.githits.com/mcp"
+  },
+  {
+    "id": "era-context",
+    "name": "Era Context",
+    "category": "finance",
+    "desc": "الشؤون المالية وتنظيمها.",
+    "descEn": "Personal finances and organisation.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.era.app/mcp"
+  },
+  {
+    "id": "sonatype-guide",
+    "name": "Sonatype Guide",
+    "category": "dev",
+    "desc": "إصدارات تبعيات أكثر أماناً.",
+    "descEn": "Safer dependency versions.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.guide.sonatype.com/mcp"
+  },
+  {
+    "id": "synthesize-bio",
+    "name": "Synthesize Bio",
+    "category": "health",
+    "desc": "تحليلات التعبير الجيني.",
+    "descEn": "Gene expression analysis.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "tierzero",
+    "name": "TierZero",
+    "category": "dev",
+    "desc": "حوادث الإنتاج.",
+    "descEn": "Production incidents.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "gocardless",
+    "name": "GoCardless",
+    "category": "finance",
+    "desc": "تكاملات الدفع.",
+    "descEn": "Payment integrations.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.gocardless.com/mcp"
+  },
+  {
+    "id": "quiverai",
+    "name": "QuiverAI",
+    "category": "creative",
+    "desc": "رسوم SVG قابلة للتحرير.",
+    "descEn": "Editable SVG graphics.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "granted",
+    "name": "Granted",
+    "category": "business",
+    "desc": "المنح والممولون.",
+    "descEn": "Grants and funders.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "profound",
+    "name": "Profound",
+    "category": "business",
+    "desc": "الظهور في محركات الذكاء الاصطناعي.",
+    "descEn": "Visibility in AI search engines.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.tryprofound.com/mcp"
+  },
+  {
+    "id": "roboflow",
+    "name": "Roboflow",
+    "category": "dev",
+    "desc": "مشاريع الرؤية الحاسوبية.",
+    "descEn": "Computer vision projects.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.roboflow.com/mcp"
+  },
+  {
+    "id": "aws-marketplace",
+    "name": "AWS Marketplace",
+    "category": "dev",
+    "desc": "حلول AWS Marketplace.",
+    "descEn": "AWS Marketplace solutions.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "antimetal",
+    "name": "Antimetal",
+    "category": "dev",
+    "desc": "مشكلات الإنتاج.",
+    "descEn": "Production issues.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "cockroachdb-cloud",
+    "name": "CockroachDB Cloud",
+    "category": "dev",
+    "desc": "عناقيد CockroachDB.",
+    "descEn": "CockroachDB clusters.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://cockroachlabs.cloud/mcp"
+  },
+  {
+    "id": "vantage",
+    "name": "Vantage",
+    "category": "dev",
+    "desc": "تكاليف السحابة وميزانياتها.",
+    "descEn": "Cloud costs and budgets.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.vantage.sh/mcp"
+  },
+  {
+    "id": "clickhouse",
+    "name": "ClickHouse",
+    "category": "dev",
+    "desc": "بيانات ClickHouse Cloud.",
+    "descEn": "ClickHouse Cloud data.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.clickhouse.cloud/mcp"
+  },
+  {
+    "id": "buildkite",
+    "name": "Buildkite",
+    "category": "dev",
+    "desc": "خطوط البناء والاختبار.",
+    "descEn": "Build and test pipelines.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.buildkite.com/mcp"
+  },
+  {
+    "id": "whop",
+    "name": "Whop",
+    "category": "business",
+    "desc": "منتجات Whop وعضوياته.",
+    "descEn": "Whop products and memberships.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.whop.com/mcp"
+  },
+  {
+    "id": "plain",
+    "name": "Plain",
+    "category": "business",
+    "desc": "الدعم وعمليات العملاء.",
+    "descEn": "Customer support and operations.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.plain.com/mcp"
+  },
+  {
+    "id": "chartmogul",
+    "name": "ChartMogul",
+    "category": "finance",
+    "desc": "الإيرادات والعملاء.",
+    "descEn": "Revenue and customers.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "ashby",
+    "name": "Ashby",
+    "category": "business",
+    "desc": "التوظيف والمرشحون.",
+    "descEn": "Hiring and candidates.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "jentic",
+    "name": "Jentic",
+    "category": "dev",
+    "desc": "واجهات API وسير العمل.",
+    "descEn": "APIs and workflows.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "subscriptionflow",
+    "name": "SubscriptionFlow",
+    "category": "finance",
+    "desc": "الاشتراكات والفوترة.",
+    "descEn": "Subscriptions and billing.",
+    "status": "mcp",
+    "kind": "open",
+    "mcp": "https://mcp.subscriptionflow.com/mcp"
+  },
+  {
+    "id": "orion",
+    "name": "Orion",
+    "category": "business",
+    "desc": "المشاريع ومؤشرات الأداء.",
+    "descEn": "Projects and performance indicators.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "incident-io",
+    "name": "incident.io",
+    "category": "dev",
+    "desc": "الحوادث والمناوبات.",
+    "descEn": "Incidents and on-call.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.incident.io/mcp"
+  },
+  {
+    "id": "carta-crm",
+    "name": "Carta CRM",
+    "category": "finance",
+    "desc": "العلاقات وجمع التمويل.",
+    "descEn": "Relationships and fundraising.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "sybill",
+    "name": "Sybill",
+    "category": "business",
+    "desc": "محادثات المبيعات.",
+    "descEn": "Sales conversations.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.sybill.ai/mcp"
+  },
+  {
+    "id": "amplemarket",
+    "name": "Amplemarket",
+    "category": "business",
+    "desc": "التنقيب ومسار الصفقات.",
+    "descEn": "Prospecting and deal pipeline.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.amplemarket.com/mcp"
+  },
+  {
+    "id": "doola",
+    "name": "doola",
+    "category": "business",
+    "desc": "تأسيس الشركات.",
+    "descEn": "Company formation.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "enterpret",
+    "name": "Enterpret",
+    "category": "business",
+    "desc": "ملاحظات العملاء.",
+    "descEn": "Customer feedback.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "aweber",
+    "name": "AWeber",
+    "category": "business",
+    "desc": "المشتركون والقوائم.",
+    "descEn": "Subscribers and lists.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.aweber.com/mcp"
+  },
+  {
+    "id": "workable",
+    "name": "Workable",
+    "category": "business",
+    "desc": "التوظيف والموارد البشرية.",
+    "descEn": "Hiring and HR.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.workable.com/mcp"
+  },
+  {
+    "id": "demodesk",
+    "name": "Demodesk",
+    "category": "business",
+    "desc": "اجتماعات المبيعات.",
+    "descEn": "Sales meetings.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.demodesk.com/mcp"
+  },
+  {
+    "id": "shapes",
+    "name": "Shapes",
+    "category": "business",
+    "desc": "بيانات القوى العاملة.",
+    "descEn": "Workforce data.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "unthread",
+    "name": "Unthread",
+    "category": "business",
+    "desc": "محادثات الدعم.",
+    "descEn": "Support conversations.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "fiscal",
+    "name": "Fiscal",
+    "category": "finance",
+    "desc": "البيانات المالية المؤسسية.",
+    "descEn": "Institutional financial data.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "harness",
+    "name": "Harness",
+    "category": "dev",
+    "desc": "سير التسليم.",
+    "descEn": "Delivery pipelines.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.harness.io/mcp"
+  },
+  {
+    "id": "mixpanel",
+    "name": "Mixpanel",
+    "category": "dev",
+    "desc": "تحليل السلوك.",
+    "descEn": "Behaviour analytics.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.mixpanel.com/mcp"
+  },
+  {
+    "id": "mintlify",
+    "name": "Mintlify",
+    "category": "dev",
+    "desc": "إنشاء التوثيق.",
+    "descEn": "Documentation creation.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.mintlify.com/mcp"
+  },
+  {
+    "id": "eraser",
+    "name": "Eraser",
+    "category": "dev",
+    "desc": "مخططات تقنية.",
+    "descEn": "Technical diagrams.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://app.eraser.io/api/mcp"
+  },
+  {
+    "id": "digits",
+    "name": "Digits",
+    "category": "finance",
+    "desc": "المعاملات والقوائم المالية.",
+    "descEn": "Transactions and financial statements.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "coindesk",
+    "name": "CoinDesk",
+    "category": "finance",
+    "desc": "أسواق العملات الرقمية.",
+    "descEn": "Digital currency markets.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.coindesk.com/mcp"
+  },
+  {
+    "id": "zocks",
+    "name": "Zocks",
+    "category": "business",
+    "desc": "معلومات العملاء والاجتماعات.",
+    "descEn": "Client information and meetings.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "rillet",
+    "name": "Rillet",
+    "category": "finance",
+    "desc": "المحاسبة الحية.",
+    "descEn": "Live accounting.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "descript",
+    "name": "Descript",
+    "category": "creative",
+    "desc": "إنشاء الوسائط وتحريرها.",
+    "descEn": "Media creation and editing.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "tango",
+    "name": "Tango",
+    "category": "business",
+    "desc": "فرص الشراء الفيدرالية.",
+    "descEn": "Federal purchasing opportunities.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.tango.us/mcp"
+  },
+  {
+    "id": "lucid",
+    "name": "Lucid",
+    "category": "productivity",
+    "desc": "مستندات Lucid.",
+    "descEn": "Lucid documents.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.lucid.app/mcp"
+  },
+  {
+    "id": "learning-commons",
+    "name": "Learning Commons",
+    "category": "productivity",
+    "desc": "معايير K-12 التعليمية.",
+    "descEn": "K-12 learning standards.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://mcp.learningcommons.org/mcp"
+  },
+  {
+    "id": "splice",
+    "name": "Splice",
+    "category": "creative",
+    "desc": "عينات صوتية وموسيقى.",
+    "descEn": "Sound samples and music.",
+    "status": "mcp",
+    "kind": "oauth",
+    "mcp": "https://mcp.splice.com/mcp"
+  },
+  {
+    "id": "deepnote",
+    "name": "Deepnote",
+    "category": "dev",
+    "desc": "دفاتر Deepnote.",
+    "descEn": "Deepnote notebooks.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "dovetail",
+    "name": "Dovetail",
+    "category": "business",
+    "desc": "مشاريع البحث ورؤاه.",
+    "descEn": "Research projects and insights.",
+    "status": "mcp",
+    "kind": "key",
+    "mcp": "https://dovetail.com/api/mcp"
+  },
+  {
+    "id": "viator",
+    "name": "Viator",
+    "category": "travel",
+    "desc": "تجارب السفر.",
+    "descEn": "Travel experiences.",
+    "status": "planned",
+    "kind": ""
+  },
+  {
+    "id": "project-analysis",
+    "name": "التحليل المحلي",
+    "nameEn": "Project analysis",
+    "category": "dev",
+    "desc": "يقرأ مشروعك ويخبرك بما فيه دون أن يغيّر شيئاً.",
+    "descEn": "Reads your project and tells you what is in it without changing anything.",
+    "status": "ready",
+    "kind": "project"
+  },
+  {
+    "id": "project-note",
+    "name": "ملاحظة المشروع",
+    "nameEn": "Project note",
+    "category": "productivity",
+    "desc": "يحفظ ملاحظة في ذاكرة المشروع.",
+    "descEn": "Saves a note in the project's memory.",
+    "status": "ready",
+    "kind": "memory"
+  },
+  {
+    "id": "desktop-control",
+    "name": "تشغيل سطح المكتب",
+    "nameEn": "Desktop control",
+    "category": "productivity",
+    "desc": "لقطات شاشة وكتابة ونقر وفتح تطبيقات بموافقتك.",
+    "descEn": "Screenshots, typing, clicking and opening apps, with your permission.",
+    "status": "ready",
+    "kind": "desktop"
+  }
+]

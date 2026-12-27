@@ -1,0 +1,66 @@
+/* صفحة المحادثة: قائمة جانبية للمشاريع والمحادثات + المحادثة النشطة. تدعم الاتجاهين عبر الخصائص المنطقية. */
+
+.chat-page { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 12px; height: 100%; grid-template-rows: minmax(0, 1fr); align-content: stretch; }
+.chat-panel { min-height: 0; }
+
+/* القائمة الجانبية */
+.chat-side {
+  display: flex; flex-direction: column; gap: 10px; min-height: 0;
+  padding: 12px; border: 1px solid var(--line); border-radius: 4px;
+  background: linear-gradient(160deg, var(--panel), rgba(3, 12, 22, .72));
+}
+.cs-actions { display: grid; gap: 6px; }
+.cs-actions .btn { justify-content: center; width: 100%; }
+.cs-search { display: flex; align-items: center; gap: 6px; padding: 0 10px; border: 1px solid var(--line); border-radius: 4px; background: rgba(2, 12, 22, .7); color: var(--ink-3); }
+.cs-search input { flex: 1; border: 0; background: transparent; box-shadow: none; padding: 7px 0; }
+.cs-groups { flex: 1; overflow: auto; display: grid; gap: 8px; align-content: start; padding-inline-end: 2px; }
+.cs-group { border: 1px solid transparent; border-radius: 4px; padding: 4px; }
+.cs-group.picked { border-color: var(--line-2); background: color-mix(in srgb, var(--accent) 5%, transparent); }
+.cs-group header { display: flex; align-items: center; gap: 4px; }
+.cs-toggle { flex: 1; min-width: 0; display: flex; align-items: center; gap: 6px; padding: 5px 4px; color: var(--ink); text-align: start; }
+.cs-toggle b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.cs-toggle .ico { color: var(--accent); flex: none; }
+.cs-toggle em.warn { font: 10px var(--font-mono); color: var(--danger); font-style: normal; }
+.chev { display: inline-grid; transition: transform .15s; color: var(--ink-3); }
+.chev .ico { color: var(--ink-3); }
+.chev.open { transform: rotate(90deg); }
+[dir='rtl'] .chev:not(.open) { transform: rotate(180deg); }
+.cs-path { display: block; margin: 0 6px 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10px; color: var(--ink-3); }
+.cs-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.cs-empty { padding: 4px 26px; }
+.cs-item { display: flex; align-items: center; gap: 4px; border-radius: 3px; padding-inline-start: 18px; }
+.cs-item:hover, .cs-item.active { background: rgba(14, 44, 70, .65); }
+.cs-item.active { box-shadow: inset 2px 0 0 var(--accent); }
+[dir='rtl'] .cs-item.active { box-shadow: inset -2px 0 0 var(--accent); }
+.cs-item input { flex: 1; padding: 5px 6px; font-size: 13px; }
+.cs-open { flex: 1; min-width: 0; display: grid; padding: 6px 4px; text-align: start; color: var(--ink-2); }
+.cs-item.active .cs-open { color: var(--ink); }
+.cs-open span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
+.cs-open small { font: 10px var(--font-mono); color: var(--ink-3); }
+.cs-tools { display: flex; gap: 2px; opacity: 0; transition: opacity .15s; }
+.cs-group header:hover .cs-tools, .cs-item:hover .cs-tools, .cs-tools.show, .cs-tools:focus-within { opacity: 1; }
+.icon-btn { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 3px; color: var(--ink-3); }
+.icon-btn:hover { color: var(--accent); background: rgba(255, 255, 255, .05); }
+.icon-btn.danger:hover, .icon-btn.danger { color: var(--danger); }
+.cs-confirm { display: grid; gap: 6px; margin: 4px; padding: 8px; border: 1px solid color-mix(in srgb, var(--danger) 45%, transparent); border-radius: 4px; background: rgba(60, 6, 16, .35); }
+.cs-confirm p { margin: 0; font-size: 12px; color: var(--ink-2); }
+.btn.danger { color: #fff; background: var(--danger); }
+
+/* المحادثة النشطة */
+.chat-where { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-2); }
+.chat-where code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.msg-tool { align-self: center; display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border: 1px dashed var(--line-2); border-radius: 12px; color: var(--accent-2); font-size: 11px; }
+.msg-tool code { color: var(--accent-2); }
+.msg-info { align-self: center; margin: 0; color: var(--ink-3); font-size: 12px; }
+.command-input textarea { flex: 1; resize: none; max-height: 160px; border: 0; background: transparent; box-shadow: none; padding: 8px 2px; font: inherit; color: inherit; field-sizing: content; }
+
+/* شاشات ضيقة: القائمة تضيق وتبقى كاملة بجانب المحادثة */
+@media (max-width: 1100px) { .chat-page { grid-template-columns: 220px minmax(0, 1fr); } }
+
+/* اتجاه كل رسالة حسب لغتها (العربية يمين، الإنجليزية يسار) مهما كانت لغة الواجهة */
+.msg p, .cs-open span, .command-input textarea { unicode-bidi: plaintext; text-align: start; }
+.msg p:dir(ltr) { text-align: left; }
+.msg p:dir(rtl) { text-align: right; }
+
+/* عنوان المحادثة نص المستخدم: بلا تكبير أحرف وباتجاه لغته */
+.chat-panel .panel-head h3 { text-transform: none; letter-spacing: .02em; unicode-bidi: plaintext; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 60ch; }

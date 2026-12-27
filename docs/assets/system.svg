@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700" role="img" aria-label="NETRON system overview">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a2a40"/><stop offset="1" stop-color="#020810"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fe6ff"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffc24d"/></marker></defs>
+<rect width="1280" height="700" rx="14" fill="url(#bg)"/>
+<rect x="30" y="30" width="880" height="640" rx="12" fill="none" stroke="#5fe6ff" stroke-opacity=".35" stroke-dasharray="6 5"/><text x="46" y="56" fill="#5fe6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1">YOUR WINDOWS COMPUTER</text>
+<rect x="60" y="75" width="390" height="74" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="255.0" y="108" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Interface</text>
+<text x="255.0" y="130" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">React · Three.js · WebView2</text>
+<rect x="490" y="75" width="390" height="74" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="685.0" y="108" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Shell</text>
+<text x="685.0" y="130" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">Tauri 2 · tray · hotkey · Telegram</text>
+<rect x="60" y="215" width="820" height="64" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="470.0" y="243" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Runtime</text>
+<text x="470.0" y="265" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">conversations · tasks · routines · approvals · cancellation</text>
+<rect x="60" y="345" width="240" height="90" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="180.0" y="376" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Agent</text>
+<text x="180.0" y="398" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">tool loop · parallel workers</text>
+<text x="180.0" y="418" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">memory · skills</text>
+<rect x="350" y="345" width="240" height="90" rx="8" fill="#2a1d08" stroke="#ffc24d" stroke-width="1.5"/>
+<text x="470.0" y="386" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Permission gate</text>
+<text x="470.0" y="408" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">ask · allow · always refuse</text>
+<rect x="640" y="345" width="240" height="90" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="760.0" y="376" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Tools</text>
+<text x="760.0" y="398" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">files · shell · desktop</text>
+<text x="760.0" y="418" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">web · mail · documents</text>
+<rect x="60" y="530" width="240" height="100" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="180.0" y="566" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Voice</text>
+<text x="180.0" y="588" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">VAD · whisper.cpp</text>
+<text x="180.0" y="608" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">wake word · double clap</text>
+<rect x="350" y="530" width="240" height="100" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="470.0" y="566" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Local data</text>
+<text x="470.0" y="588" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">history · memory · audit log</text>
+<text x="470.0" y="608" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">keys in Credential Manager</text>
+<rect x="640" y="530" width="240" height="100" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="760.0" y="566" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Local models</text>
+<text x="760.0" y="588" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">Ollama · LM Studio</text>
+<text x="760.0" y="608" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">llama.cpp · installed CLIs</text>
+<rect x="950" y="30" width="300" height="640" rx="12" fill="none" stroke="#5fe6ff" stroke-opacity=".35" stroke-dasharray="6 5"/><text x="966" y="56" fill="#5fe6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="15" letter-spacing="1">OVER THE INTERNET</text>
+<rect x="975" y="75" width="250" height="110" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="1100.0" y="106" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Cloud models</text>
+<text x="1100.0" y="128" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">OpenAI · Anthropic · Gemini</text>
+<text x="1100.0" y="148" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">Groq · DeepSeek · xAI</text>
+<text x="1100.0" y="168" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">OpenRouter · Nous</text>
+<rect x="975" y="215" width="250" height="90" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="1100.0" y="246" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Live and speech</text>
+<text x="1100.0" y="268" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">Gemini Live · Edge</text>
+<text x="1100.0" y="288" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">OpenAI · ElevenLabs · Deepgram</text>
+<rect x="975" y="345" width="250" height="90" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="1100.0" y="386" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Web</text>
+<text x="1100.0" y="408" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">search · pages</text>
+<rect x="975" y="530" width="250" height="100" rx="8" fill="#06202f" stroke="#1fb8e0" stroke-width="1.5"/>
+<text x="1100.0" y="566" text-anchor="middle" fill="#e6f6ff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600">Services</text>
+<text x="1100.0" y="588" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">MCP servers · mail</text>
+<text x="1100.0" y="608" text-anchor="middle" fill="#9fc3d6" font-family="'Segoe UI', Arial, sans-serif" font-size="14">Telegram</text>
+<path d="M450 112H486" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M685 149V211" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M180 279V341" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M300 390H346" fill="none" stroke="#ffc24d" stroke-width="2" marker-end="url(#g)"/>
+<path d="M590 390H636" fill="none" stroke="#ffc24d" stroke-width="2" marker-end="url(#g)"/>
+<path d="M880 390H971" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M880 420C925 420 925 580 971 580" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M110 435C110 480 110 490 110 526" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M230 435C230 485 430 480 430 526" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M270 435C270 505 740 470 740 526" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M880 235C925 235 925 130 971 130" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M880 260H971" fill="none" stroke="#5fe6ff" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+</svg>

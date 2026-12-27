@@ -1,0 +1,23 @@
+{
+  "name": "netron",
+  "version": "1.10.0",
+  "private": true,
+  "description": "NETRON native desktop assistant",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run tauri --prefix apps/desktop -- dev",
+    "test": "cargo test --workspace && npm test --prefix apps/desktop",
+    "typecheck": "cargo check --workspace && npm run typecheck --prefix apps/desktop",
+    "lint": "cargo clippy --workspace --all-targets -- -D warnings",
+    "build": "npm run tauri --prefix apps/desktop -- build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/D0shi-Eng/NETRON-AI.git"
+  },
+  "author": "Abdulrahman Al-Doshi"
+}
